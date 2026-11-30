@@ -35,7 +35,7 @@ workItems:
     title: Headcount at Q1 close is nearly empty
     points: 20
 regressionPoints: 30
-published: false
+published: true
 order: 1
 ---
 
