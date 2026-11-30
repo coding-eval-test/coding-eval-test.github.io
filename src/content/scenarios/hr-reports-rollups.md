@@ -2,7 +2,7 @@
 id: hr-reports-rollups
 title: HR Reports II — Joins & Rollups
 summary: >-
-  Back on the people-analytics team: write the three payroll and overtime reports
+  Join the people-analytics team for a harder backlog: write the three payroll and overtime reports
   finance and HR are waiting on, and find out why the department summary says
   Finance has eight people when it has five.
 difficulty: intermediate
