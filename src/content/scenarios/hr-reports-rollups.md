@@ -39,7 +39,7 @@ workItems:
     title: Department headcount is too high
     points: 20
 regressionPoints: 20
-published: false
+published: true
 order: 2
 ---
 
