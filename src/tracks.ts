@@ -29,7 +29,7 @@ export const TRACKS = [
   {
     id: 'python',
     label: 'Python',
-    blurb: 'Core Python practice: object-oriented design, exceptions, and the object model.',
+    blurb: 'Core Python practice: object-oriented design, exceptions, the object model, decorators, generators, context managers and file I/O.',
     order: 4,
   },
   {
