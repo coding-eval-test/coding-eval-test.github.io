@@ -45,7 +45,7 @@ workItems:
     type: problem
     title: Metaprogramming
     points: 20
-published: false
+published: true
 order: 2
 ---
 
